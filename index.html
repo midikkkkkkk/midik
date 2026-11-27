@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Responsive Solutions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#home">SOLUTIONS</a>
+  <button class="menu" aria-label="Menu">☰</button>
+  <nav><a href="#home">Home</a><a href="#solutions">Solutions</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+
+<section class="hero" id="home">
+  <div>
+    <small>BUSINESS & MANAGEMENT</small>
+    <h1>We'll help manage your business</h1>
+    <p>We provide practical strategies, consulting and digital solutions that help companies grow, adapt and reach their goals.</p>
+    <a class="btn" href="#solutions">Explore solutions</a>
+  </div>
+</section>
+
+<section class="solutions" id="solutions">
+  <div class="heading"><small>WHAT WE DO</small><h2>Our solutions</h2></div>
+  <div class="grid">
+    <article class="card photo p1"><div><h3>Consultations</h3><p>Clear recommendations for your next business step.</p><b>↗</b></div></article>
+    <article class="card orange"><div><h3>Strategy</h3><p>Build a focused plan and turn ideas into measurable results.</p><b>◎</b></div></article>
+    <article class="card photo p2"><div><h3>Investment</h3><p>Make smarter decisions about resources and opportunities.</p><b>◇</b></div></article>
+    <article class="card lime"><div><h3>Marketing</h3><p>Reach the right audience with a simple digital strategy.</p><b>✦</b></div></article>
+    <article class="card photo p3"><div><h3>Startups</h3><p>Support for new products, teams and growing companies.</p><b>△</b></div></article>
+    <article class="card cyan"><div><h3>Anti-Crisis</h3><p>Fast solutions for difficult situations and changing markets.</p><b>+</b></div></article>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div><small>WHY US</small><h2>Simple ideas. Practical results.</h2></div>
+  <p>Our approach combines clear communication, modern tools and responsive design. The layout adapts to desktop, tablet and mobile screens.</p>
+</section>
+
+<section class="contact" id="contact">
+  <small>LET'S TALK</small><h2>Ready to move forward?</h2>
+  <a class="btn" href="mailto:hello@example.com">Contact us</a>
+</section>
+
+<footer><span>Responsive Solutions</span><span>Student project · 2П1</span></footer>
+
+<script>
+const menu=document.querySelector('.menu'),nav=document.querySelector('nav');
+menu.onclick=()=>nav.classList.toggle('open');
+</script>
+</body>
+</html>
